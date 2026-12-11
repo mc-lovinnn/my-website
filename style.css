@@ -135,7 +135,7 @@ body {
 /* OPEN STATE */
 
 .info-section.open .info-text {
-    max-height: 300px;
+    max-height: 2000px;
     opacity: 1;
     margin-top: 15px;
 }
@@ -170,4 +170,8 @@ body {
     .info-text p {
         font-size: 16px;
     }
+
+    .info-section.open .info-text {
+    max-height: 2000px;
+}
 }
