@@ -1,0 +1,14 @@
+
+
+# Ignore large working files
+*.psd
+*.indd
+*.heic
+*.raw
+*.cr2
+*.nef
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
